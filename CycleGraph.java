@@ -3,6 +3,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CycleGraph {
+    
     public static void main(String[] args) {
         List<List<Integer>> adj = new ArrayList<>();
         for (int i = 0; i < 3; i++) {
