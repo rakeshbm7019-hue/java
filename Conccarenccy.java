@@ -4,7 +4,8 @@ public class Conccarenccy {
     public static void main(String[] args) throws InterruptedException, ExecutionException {
         ExecutorService executor = Executors.newFixedThreadPool(3);
 
-        Callable<Integer> task1 = () -> {
+        Callable<Integer> task1 = () -> 
+        {
             Thread.sleep(1000);
             return 42;
         };
